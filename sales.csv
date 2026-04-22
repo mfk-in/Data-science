@@ -1,0 +1,11 @@
+Cust_ID,Name,Date,Amount,City
+101,Ali Khan,2025-10-07,5000,Lahore
+102,Sara Ahmed,07/10/2025,7000,Karachi
+103,Ahmed Ali,2025/10/08,6000,
+101,Ali Khan,2025-10-07,5000,Lahore
+104,Hina Noor,08-10-2025,,Islamabad
+105,Bilal Raza,2025-10-09,8000,Multan
+106,Ayesha Malik,09/10/2025,7500,Lahore
+107,Usman Tariq,2025/10/10,,Faisalabad
+108,Zara Sheikh,10-10-2025,6800,Karachi
+109,Omar Farooq,2025-10-11,7200,Lahore City
